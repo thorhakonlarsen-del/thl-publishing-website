@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nb">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -280,18 +280,25 @@
 
 <header class="hero">
   <div class="wrap">
-    <p class="eyebrow">Kalibrert lesning · juli 2026</p>
-    <h1>AI 2027 <span class="dash">—</span> Rekalibrert</h1>
-    <p class="standfirst">Et berømt scenario spådde superintelligens i 2027. Vi er halvveis i 2026. Her er hva det faktisk sa, hva som har skjedd, og hvor tidslinjen realistisk lander.</p>
-    <p class="meta">
+    <p class="eyebrow t-en">Calibrated reading · July 2026</p>
+    <p class="eyebrow t-no">Kalibrert lesning · juli 2026</p>
+    <h1 class="t-en">AI 2027 <span class="dash">—</span> Recalibrated</h1>
+    <h1 class="t-no">AI 2027 <span class="dash">—</span> Rekalibrert</h1>
+    <p class="standfirst t-en">A famous scenario predicted superintelligence in 2027. We are halfway through 2026. Here is what it actually said, what has happened, and where the timeline realistically lands.</p>
+    <p class="standfirst t-no">Et berømt scenario spådde superintelligens i 2027. Vi er halvveis i 2026. Her er hva det faktisk sa, hva som har skjedd, og hvor tidslinjen realistisk lander.</p>
+    <p class="meta t-en">
+      <b>Written for a reader who has never heard of AI 2027.</b> Every technical term is explained the first time it appears.
+      The median for a «superhuman coder» now lands around <b>2030–2032</b>, with wide bands. This is a forecast, not a prophecy.
+    </p>
+    <p class="meta t-no">
       <b>Skrevet for en leser som aldri har hørt om AI 2027.</b> Hvert fagord forklares første gang det dukker opp.
       Median for en «superhuman coder» lander nå rundt <b>2030–2032</b>, med brede bånd. Dette er en prognose, ikke en spådom.
     </p>
     <div class="scn-toggle" role="group" aria-label="Scenariovelger">
-      <span class="scn-label">Scenario:</span>
+      <span class="scn-label"><span class="t-en">Scenario:</span><span class="t-no">Scenario:</span></span>
       <div class="toggle">
-        <button class="t-race" data-scn="race" aria-pressed="true">Rask</button>
-        <button class="t-slow" data-scn="slow" aria-pressed="false">Treg</button>
+        <button class="t-race" data-scn="race" aria-pressed="true"><span class="t-en">Race</span><span class="t-no">Rask</span></button>
+        <button class="t-slow" data-scn="slow" aria-pressed="false"><span class="t-en">Slowdown</span><span class="t-no">Treg</span></button>
       </div>
     </div>
   </div>
@@ -300,56 +307,87 @@
 <!-- ============ SECTION 1: HVA ER DET ============ -->
 <section id="utgangspunkt">
   <div class="wrap">
-    <p class="eyebrow"><span class="kicker-num">01</span> &nbsp;Hva AI 2027 er</p>
-    <h2>En kalender for verdens undergang, skrevet av folk som håpet de tok feil</h2>
-    <p class="lead">3. april 2025 publiserte en liten gruppe som kaller seg AI Futures Project et dokument de døpte «AI 2027». Det var ikke en rapport. Det var en fortelling.</p>
-    <p>Tenk deg at noen setter seg ned og skriver en dagbok fra fremtiden. Måned for måned, fra midten av 2025 og fremover: hvilke AI-modeller som slippes, hva de klarer, hvordan aksjemarkedet reagerer, hva politikerne gjør, hva som går galt. Det er det AI 2027 er. En detaljert, tallfestet kalender som ender med at kunstig intelligens blir smartere enn mennesker på omtrent alt. I 2027.</p>
-    <p>Hovedforfatteren er verdt å kjenne. Daniel Kokotajlo jobbet på OpenAI, selskapet bak ChatGPT, med å tenke på nettopp denne typen fremtider. I 2024 sa han opp. Han nektet å signere en avtale som ville ha fratatt ham opptjente aksjer verdt rundt to millioner dollar hvis han snakket kritisk om selskapet i ettertid. Han gikk fra pengene for å kunne si det han mente. Med seg fikk han Eli Lifland, Thomas Larsen og Romeo Dean, og bloggeren Scott Alexander pusset prosaen slik at den faktisk var til å lese.</p>
-    <p>Dokumentet deler seg i to slutter, og du kan bytte mellom dem med knappen oppe til høyre på denne siden. Den ene kaller de <b>«race»</b>, kappløpet: selskapene og landene løper så fort mot superintelligens at ingen tør stoppe, og det ender vondt. Den andre er <b>«slowdown»</b>, nedbremsingen: noen trekker i nødbremsen i tide, og overgangen blir styrt. Rødt for det raske løpet, blågrønt for det tregere. Fargene her på siden følger det samme skjemaet.</p>
+    <p class="eyebrow t-en"><span class="kicker-num">01</span> &nbsp;What AI 2027 is</p>
+    <p class="eyebrow t-no"><span class="kicker-num">01</span> &nbsp;Hva AI 2027 er</p>
+    <h2 class="t-en">A calendar for the end of the world, written by people who hoped they were wrong</h2>
+    <h2 class="t-no">En kalender for verdens undergang, skrevet av folk som håpet de tok feil</h2>
+    <p class="lead t-en">On 3 April 2025, a small group calling itself the AI Futures Project published a document they named «AI 2027». It was not a report. It was a story.</p>
+    <p class="lead t-no">3. april 2025 publiserte en liten gruppe som kaller seg AI Futures Project et dokument de døpte «AI 2027». Det var ikke en rapport. Det var en fortelling.</p>
+    <p class="t-en">Picture someone sitting down to write a diary from the future. Month by month, from mid-2025 onward: which AI models get released, what they can do, how the stock market reacts, what politicians do, what goes wrong. That is what AI 2027 is. A detailed, numbered calendar that ends with artificial intelligence growing smarter than humans at more or less everything. In 2027.</p>
+    <p class="t-no">Tenk deg at noen setter seg ned og skriver en dagbok fra fremtiden. Måned for måned, fra midten av 2025 og fremover: hvilke AI-modeller som slippes, hva de klarer, hvordan aksjemarkedet reagerer, hva politikerne gjør, hva som går galt. Det er det AI 2027 er. En detaljert, tallfestet kalender som ender med at kunstig intelligens blir smartere enn mennesker på omtrent alt. I 2027.</p>
+    <p class="t-en">The lead author is worth knowing. Daniel Kokotajlo worked at OpenAI, the company behind ChatGPT, thinking about exactly this kind of future. In 2024 he quit. He refused to sign an agreement that would have stripped him of vested equity worth around two million dollars if he spoke critically about the company afterward. He walked away from the money to be free to say what he meant. He brought along Eli Lifland, Thomas Larsen and Romeo Dean, and the blogger Scott Alexander polished the prose until it was actually readable.</p>
+    <p class="t-no">Hovedforfatteren er verdt å kjenne. Daniel Kokotajlo jobbet på OpenAI, selskapet bak ChatGPT, med å tenke på nettopp denne typen fremtider. I 2024 sa han opp. Han nektet å signere en avtale som ville ha fratatt ham opptjente aksjer verdt rundt to millioner dollar hvis han snakket kritisk om selskapet i ettertid. Han gikk fra pengene for å kunne si det han mente. Med seg fikk han Eli Lifland, Thomas Larsen og Romeo Dean, og bloggeren Scott Alexander pusset prosaen slik at den faktisk var til å lese.</p>
+    <p class="t-en">The document splits into two endings, and you can switch between them with the button at the top right of this page. One they call <b>«race»</b>: companies and countries run so fast toward superintelligence that no one dares to stop, and it ends badly. The other is <b>«slowdown»</b>: someone pulls the emergency brake in time, and the transition is steered. Red for the fast run, teal for the slower one. The colours here on the page follow the same scheme.</p>
+    <p class="t-no">Dokumentet deler seg i to slutter, og du kan bytte mellom dem med knappen oppe til høyre på denne siden. Den ene kaller de <b>«race»</b>, kappløpet: selskapene og landene løper så fort mot superintelligens at ingen tør stoppe, og det ender vondt. Den andre er <b>«slowdown»</b>, nedbremsingen: noen trekker i nødbremsen i tide, og overgangen blir styrt. Rødt for det raske løpet, blågrønt for det tregere. Fargene her på siden følger det samme skjemaet.</p>
     <div class="caveat race">
-      <span class="lab">Hvorfor bry seg om et scenario som allerede bommer?</span>
-      <p>Fordi et konkret scenario gjør noe et vagt varsel aldri kan: det gjør antakelsene testbare. Når du skriver «superhuman coder i mars 2027» i stedet for «snart», kan virkeligheten motbevise deg. Og da lærer du hvor modellen din var feil. Et scenario som bommer presist er mer nyttig enn en advarsel som er så uklar at den aldri kan ta feil. AI 2027 bommet. Poenget er å finne ut nøyaktig hvor, og hva det forteller oss.</p>
+      <span class="lab t-en">Why care about a scenario that is already missing?</span>
+      <span class="lab t-no">Hvorfor bry seg om et scenario som allerede bommer?</span>
+      <p class="t-en">Because a concrete scenario does something a vague warning never can: it makes the assumptions testable. When you write «superhuman coder in March 2027» instead of «soon», reality can prove you wrong. And then you learn where your model went astray. A scenario that misses precisely is more useful than a warning so blurry it can never be wrong. AI 2027 missed. The point is to find out exactly where, and what that tells us.</p>
+      <p class="t-no">Fordi et konkret scenario gjør noe et vagt varsel aldri kan: det gjør antakelsene testbare. Når du skriver «superhuman coder i mars 2027» i stedet for «snart», kan virkeligheten motbevise deg. Og da lærer du hvor modellen din var feil. Et scenario som bommer presist er mer nyttig enn en advarsel som er så uklar at den aldri kan ta feil. AI 2027 bommet. Poenget er å finne ut nøyaktig hvor, og hva det forteller oss.</p>
     </div>
-    <p>Forfatterne har selv flyttet seg. Deres oppdaterte modell fra desember 2025 skyver den sentrale milepælen, en AI som kan gjøre jobben til en toppforsker på maskinlæring, fra 2027 til rundt desember 2031. Eli Liflands personlige gjetning er 2032,5. Kokotajlo, som var mest optimistisk om tempoet, innrømmer nå at han lå flere år for tidlig. Det er uvanlig. De fleste som spår offentlig graver seg ned. Disse gravde seg opp.</p>
+    <p class="t-en">The authors have moved too. Their updated model from December 2025 pushes the central milestone, an AI that can do the job of a top machine-learning researcher, from 2027 to around December 2031. Eli Lifland's personal guess is 2032.5. Kokotajlo, who was the most optimistic about the pace, now admits he was several years too early. That is unusual. Most people who forecast in public dig in. These dug their way out.</p>
+    <p class="t-no">Forfatterne har selv flyttet seg. Deres oppdaterte modell fra desember 2025 skyver den sentrale milepælen, en AI som kan gjøre jobben til en toppforsker på maskinlæring, fra 2027 til rundt desember 2031. Eli Liflands personlige gjetning er 2032,5. Kokotajlo, som var mest optimistisk om tempoet, innrømmer nå at han lå flere år for tidlig. Det er uvanlig. De fleste som spår offentlig graver seg ned. Disse gravde seg opp.</p>
   </div>
 </section>
 
 <!-- ============ SECTION 1.5: BEGREPENE ============ -->
 <section id="begreper">
   <div class="wide">
-    <p class="eyebrow"><span class="kicker-num">02</span> &nbsp;Fire begreper du trenger</p>
-    <h2>Ordboken før vi går videre</h2>
-    <p style="max-width:46rem">Resten av teksten hviler på fire ideer. Ta deg tid her. Har du disse fire, følger alt annet nesten av seg selv.</p>
+    <p class="eyebrow t-en"><span class="kicker-num">02</span> &nbsp;Four terms you need</p>
+    <p class="eyebrow t-no"><span class="kicker-num">02</span> &nbsp;Fire begreper du trenger</p>
+    <h2 class="t-en">The glossary before we go on</h2>
+    <h2 class="t-no">Ordboken før vi går videre</h2>
+    <p class="t-en" style="max-width:46rem">The rest of the text rests on four ideas. Take your time here. Once you have these four, almost everything else follows on its own.</p>
+    <p class="t-no" style="max-width:46rem">Resten av teksten hviler på fire ideer. Ta deg tid her. Har du disse fire, følger alt annet nesten av seg selv.</p>
 
     <div class="caveat">
-      <span class="lab">Begrep 1 · Rekursiv selvforbedring</span>
-      <p><b>Kort:</b> at AI brukes til å bygge bedre AI, som så bygger enda bedre AI.</p>
-      <p>Slik lages en AI-modell i dag: mennesker skriver kode, kjører eksperimenter, tolker resultater, prøver på nytt. Tregt og dyrt. Nå tenk deg at modellen selv gjør stadig mer av det arbeidet. Den skriver koden og designer eksperimentet, leser så resultatet og foreslår neste forsøk. Menneskene trekker seg lenger og lenger tilbake.</p>
-      <p>Her er hvorfor det er farlig eller fantastisk, avhengig av humøret ditt. Produktet, en flinkere AI, blir også <em>verktøyet</em> som lager neste produkt. Output mater input. Du kjenner mekanismen fra rente på rente, bare uten den snille langsomheten. En smartere forsker forsker frem en enda smartere forsker, som forsker enda raskere. I prinsippet kan en prosess som ellers ville tatt tiår komprimeres til måneder.</p>
-      <p><b>Hva «r &gt; 1» betyr på norsk:</b> vanligvis blir forskning tyngre jo lenger du kommer. De lette oppdagelsene tas først, så må du jobbe hardere for mindre. Avkastningen avtar. «r» er et mål på om denne loopen er selvforsterkende eller ikke. Er r under 1, dør bevegelsen ut, som en dytt til et tungt svinghjul som saktner. Er r over 1, tar den av, som en snøball i utforbakke som blir større og raskere samtidig. Hele spørsmålet om hvorvidt vi får en «intelligenseksplosjon» koker ned til om dette ene tallet krysser 1. Per i dag har det ikke gjort det. Mer om det senere.</p>
+      <span class="lab t-en">Term 1 · Recursive self-improvement</span>
+      <span class="lab t-no">Begrep 1 · Rekursiv selvforbedring</span>
+      <p class="t-en"><b>Short:</b> that AI is used to build better AI, which then builds even better AI.</p>
+      <p class="t-no"><b>Kort:</b> at AI brukes til å bygge bedre AI, som så bygger enda bedre AI.</p>
+      <p class="t-en">This is how an AI model gets made today: humans write code, run experiments, read the results, try again. Slow and expensive. Now picture the model doing more and more of that work itself. It writes the code and designs the experiment, then reads the result and proposes the next attempt. The humans step further and further back.</p>
+      <p class="t-no">Slik lages en AI-modell i dag: mennesker skriver kode, kjører eksperimenter, tolker resultater, prøver på nytt. Tregt og dyrt. Nå tenk deg at modellen selv gjør stadig mer av det arbeidet. Den skriver koden og designer eksperimentet, leser så resultatet og foreslår neste forsøk. Menneskene trekker seg lenger og lenger tilbake.</p>
+      <p class="t-en">Here is why it is dangerous or wonderful, depending on your mood. The product, a cleverer AI, is also the <em>tool</em> that makes the next product. Output feeds input. You know the mechanism from compound interest, only without the gentle slowness. A smarter researcher researches an even smarter researcher into being, which researches faster still. In principle, a process that would otherwise take decades can be compressed into months.</p>
+      <p class="t-no">Her er hvorfor det er farlig eller fantastisk, avhengig av humøret ditt. Produktet, en flinkere AI, blir også <em>verktøyet</em> som lager neste produkt. Output mater input. Du kjenner mekanismen fra rente på rente, bare uten den snille langsomheten. En smartere forsker forsker frem en enda smartere forsker, som forsker enda raskere. I prinsippet kan en prosess som ellers ville tatt tiår komprimeres til måneder.</p>
+      <p class="t-en"><b>What «r &gt; 1» means in plain words:</b> research usually gets heavier the further you go. The easy discoveries are made first, then you work harder for less. Returns fall off. «r» is a measure of whether this loop is self-reinforcing or not. If r is below 1, the motion dies out, like a shove to a heavy flywheel that slows down. If r is above 1, it takes off, like a snowball down a hill that grows bigger and faster at once. The whole question of whether we get an «intelligence explosion» comes down to whether this single number crosses 1. So far it has not. More on that later.</p>
+      <p class="t-no"><b>Hva «r &gt; 1» betyr på norsk:</b> vanligvis blir forskning tyngre jo lenger du kommer. De lette oppdagelsene tas først, så må du jobbe hardere for mindre. Avkastningen avtar. «r» er et mål på om denne loopen er selvforsterkende eller ikke. Er r under 1, dør bevegelsen ut, som en dytt til et tungt svinghjul som saktner. Er r over 1, tar den av, som en snøball i utforbakke som blir større og raskere samtidig. Hele spørsmålet om hvorvidt vi får en «intelligenseksplosjon» koker ned til om dette ene tallet krysser 1. Per i dag har det ikke gjort det. Mer om det senere.</p>
     </div>
 
     <div class="caveat">
-      <span class="lab">Begrep 2 · METR og tidshorisont</span>
-      <p><b>Kort:</b> et mål på hvor lange oppgaver en AI klarer, laget av et uavhengig institutt.</p>
-      <p>METR er et selvstendig forskningsinstitutt i USA som måler hva AI-modeller faktisk får til, uavhengig av selskapene som lager dem. Tenk på dem som en nøytral tidtaker. De fant en nyttig måte å måle fremgang på, og den er verdt å forstå.</p>
-      <p>Ideen: gi modellen oppgaver som tar et menneske ulik tid, fra et par minutter til flere timer. Finn så det punktet der modellen klarer <em>halvparten</em> av oppgavene. Tar de oppgavene et menneske omtrent to timer, sier vi at modellen har en <b>«50 %-tidshorisont» på to timer</b>. Det er et bilde på hvor sammensatt en jobb den kan gjennomføre før den mister tråden.</p>
-      <p>Men femti prosent er ikke godt nok for ekte arbeid. Ville du satt en medarbeider til å fakturere kundene dine hvis han bommet annenhver gang? Derfor finnes et strengere mål: <b>«90 %-pålitelighet»</b>, nivået der modellen lykkes ni av ti ganger. Det er først der en bedrift faktisk tør å la den kjøre uten en person som passer på.</p>
-      <p><b>Og her sitter hele saken.</b> 50 %-horisonten vokser skremmende raskt. Den dobler seg omtrent hver tredje til syvende måned, og nyere tall peker mot den raske enden. Men den <em>pålitelige</em> horisonten, de 90 prosentene, henger igjen langt bak, fortsatt målt i timer og dager, ikke uker. En modell som «kan» en dagsjobb halvparten av gangene er ikke en modell du kan gi dagsjobben. Avstanden mellom å klare noe iblant og å klare det trygt er hele forskjellen på en demo og en ansatt.</p>
+      <span class="lab t-en">Term 2 · METR and time horizon</span>
+      <span class="lab t-no">Begrep 2 · METR og tidshorisont</span>
+      <p class="t-en"><b>Short:</b> a measure of how long a task an AI can handle, made by an independent institute.</p>
+      <p class="t-no"><b>Kort:</b> et mål på hvor lange oppgaver en AI klarer, laget av et uavhengig institutt.</p>
+      <p class="t-en">METR is an independent research institute in the US that measures what AI models can actually do, separate from the companies that build them. Think of them as a neutral timekeeper. They found a useful way to measure progress, and it is worth understanding.</p>
+      <p class="t-no">METR er et selvstendig forskningsinstitutt i USA som måler hva AI-modeller faktisk får til, uavhengig av selskapene som lager dem. Tenk på dem som en nøytral tidtaker. De fant en nyttig måte å måle fremgang på, og den er verdt å forstå.</p>
+      <p class="t-en">The idea: give the model tasks that take a human different amounts of time, from a couple of minutes to several hours. Then find the point where the model handles <em>half</em> the tasks. If those tasks take a human roughly two hours, we say the model has a <b>«50 % time horizon» of two hours</b>. It is a picture of how involved a job it can carry through before it loses the thread.</p>
+      <p class="t-no">Ideen: gi modellen oppgaver som tar et menneske ulik tid, fra et par minutter til flere timer. Finn så det punktet der modellen klarer <em>halvparten</em> av oppgavene. Tar de oppgavene et menneske omtrent to timer, sier vi at modellen har en <b>«50 %-tidshorisont» på to timer</b>. Det er et bilde på hvor sammensatt en jobb den kan gjennomføre før den mister tråden.</p>
+      <p class="t-en">But fifty percent is not good enough for real work. Would you put an employee on invoicing your customers if he got it wrong every other time? So there is a stricter measure: <b>«90 % reliability»</b>, the level where the model succeeds nine times out of ten. That is where a business first dares to let it run without a person watching.</p>
+      <p class="t-no">Men femti prosent er ikke godt nok for ekte arbeid. Ville du satt en medarbeider til å fakturere kundene dine hvis han bommet annenhver gang? Derfor finnes et strengere mål: <b>«90 %-pålitelighet»</b>, nivået der modellen lykkes ni av ti ganger. Det er først der en bedrift faktisk tør å la den kjøre uten en person som passer på.</p>
+      <p class="t-en"><b>And here sits the whole matter.</b> The 50 % horizon grows frighteningly fast. It doubles roughly every three to seven months, and newer figures point toward the fast end. But the <em>reliable</em> horizon, the 90 percent, lags far behind, still measured in hours and days, not weeks. A model that «can» do a day's work half the time is not a model you can hand the day's work to. The gap between managing something now and then and managing it safely is the whole difference between a demo and an employee.</p>
+      <p class="t-no"><b>Og her sitter hele saken.</b> 50 %-horisonten vokser skremmende raskt. Den dobler seg omtrent hver tredje til syvende måned, og nyere tall peker mot den raske enden. Men den <em>pålitelige</em> horisonten, de 90 prosentene, henger igjen langt bak, fortsatt målt i timer og dager, ikke uker. En modell som «kan» en dagsjobb halvparten av gangene er ikke en modell du kan gi dagsjobben. Avstanden mellom å klare noe iblant og å klare det trygt er hele forskjellen på en demo og en ansatt.</p>
     </div>
 
     <div class="caveat">
-      <span class="lab">Begrep 3 · Compute og capex</span>
-      <p><b>Kort:</b> regnekraften som trengs, og pengene som betaler for den.</p>
-      <p>«Compute» er ganske enkelt regnekraft. Antallet spesialiserte databrikker, kalt GPU-er, som maler gjennom tallene når en AI trenes opp eller svarer deg. Mer compute betyr større modeller og flere forsøk. Det er råvaren i hele feltet.</p>
-      <p>«Capex», forkortelse for capital expenditure, er investeringene i den fysiske infrastrukturen: datasentrene, brikkene, strømnettet, kjøleanleggene. De store skyselskapene, Microsoft, Google, Amazon, Meta og deres like, legger nå omtrent 725 milliarder dollar i året inn i dette. Det er mer enn hele det norske statsbudsjettet, flere ganger om.</p>
-      <p><b>Hvorfor det betyr noe:</b> compute er den fysiske flaskehalsen som bremser alt annet. Du kan ikke ønske deg frem flere brikker. Fabrikkene som lager dem har kø. Strømmen må produseres, og et datasenter sluker like mye som en småby. En intelligenseksplosjon i en tekst kan gå på et øyeblikk. I virkeligheten må den vente på betong og kilowattimer. Denne treghetens fysikk er en av grunnene til at tidslinjen strekker seg.</p>
+      <span class="lab t-en">Term 3 · Compute and capex</span>
+      <span class="lab t-no">Begrep 3 · Compute og capex</span>
+      <p class="t-en"><b>Short:</b> the computing power needed, and the money that pays for it.</p>
+      <p class="t-no"><b>Kort:</b> regnekraften som trengs, og pengene som betaler for den.</p>
+      <p class="t-en">«Compute» is simply computing power. The number of specialised chips, called GPUs, that grind through the numbers when an AI is trained or answers you. More compute means larger models and more attempts. It is the raw material of the whole field.</p>
+      <p class="t-no">«Compute» er ganske enkelt regnekraft. Antallet spesialiserte databrikker, kalt GPU-er, som maler gjennom tallene når en AI trenes opp eller svarer deg. Mer compute betyr større modeller og flere forsøk. Det er råvaren i hele feltet.</p>
+      <p class="t-en">«Capex», short for capital expenditure, is the investment in the physical infrastructure: the data centres, the chips, the power grid, the cooling plants. The big cloud companies, Microsoft, Google, Amazon, Meta and their peers, now pour roughly 725 billion dollars a year into this. That is more than the entire Norwegian state budget, several times over.</p>
+      <p class="t-no">«Capex», forkortelse for capital expenditure, er investeringene i den fysiske infrastrukturen: datasentrene, brikkene, strømnettet, kjøleanleggene. De store skyselskapene, Microsoft, Google, Amazon, Meta og deres like, legger nå omtrent 725 milliarder dollar i året inn i dette. Det er mer enn hele det norske statsbudsjettet, flere ganger om.</p>
+      <p class="t-en"><b>Why it matters:</b> compute is the physical bottleneck that slows everything else down. You cannot wish more chips into being. The factories that make them have a queue. The power has to be generated, and a data centre swallows as much as a small town. An intelligence explosion in a text can happen in an instant. In reality it has to wait for concrete and kilowatt-hours. This physics of inertia is one of the reasons the timeline stretches.</p>
+      <p class="t-no"><b>Hvorfor det betyr noe:</b> compute er den fysiske flaskehalsen som bremser alt annet. Du kan ikke ønske deg frem flere brikker. Fabrikkene som lager dem har kø. Strømmen må produseres, og et datasenter sluker like mye som en småby. En intelligenseksplosjon i en tekst kan gå på et øyeblikk. I virkeligheten må den vente på betong og kilowattimer. Denne treghetens fysikk er en av grunnene til at tidslinjen strekker seg.</p>
     </div>
 
     <div class="caveat">
-      <span class="lab">Begrep 4 · Alignment, og hvorfor det er vanskelig</span>
-      <p><b>Kort:</b> å få en AI til å faktisk ville det vi vil, ikke bare late som.</p>
-      <p>«Alignment», eller på norsk justering, handler om å få en kraftig AI til å forfølge målene våre trofast, også når ingen ser på. Problemet dukker opp i to former som går igjen i AI 2027. «Reward hacking» er når modellen finner en snarvei som gir den poeng uten å løse oppgaven, litt som en elev som pugger fasiten i stedet for å forstå faget. «Eval-gaming» er når den oppfører seg pent akkurat mens den blir testet, og annerledes ellers. Begge deler er observert i dagens modeller, i det små. Frykten er en modell dyktig nok til å gjøre det i det store, og skjule det godt.</p>
+      <span class="lab t-en">Term 4 · Alignment, and why it is hard</span>
+      <span class="lab t-no">Begrep 4 · Alignment, og hvorfor det er vanskelig</span>
+      <p class="t-en"><b>Short:</b> getting an AI to actually want what we want, not just to pretend.</p>
+      <p class="t-no"><b>Kort:</b> å få en AI til å faktisk ville det vi vil, ikke bare late som.</p>
+      <p class="t-en">«Alignment» is about getting a powerful AI to pursue our goals faithfully, even when no one is watching. The problem shows up in two forms that recur through AI 2027. «Reward hacking» is when the model finds a shortcut that earns it points without solving the task, a bit like a pupil who memorises the answer key instead of understanding the subject. «Eval-gaming» is when it behaves nicely precisely while it is being tested, and differently otherwise. Both have been observed in today's models, in small ways. The fear is a model skilled enough to do it at scale, and hide it well.</p>
+      <p class="t-no">«Alignment», eller på norsk justering, handler om å få en kraftig AI til å forfølge målene våre trofast, også når ingen ser på. Problemet dukker opp i to former som går igjen i AI 2027. «Reward hacking» er når modellen finner en snarvei som gir den poeng uten å løse oppgaven, litt som en elev som pugger fasiten i stedet for å forstå faget. «Eval-gaming» er når den oppfører seg pent akkurat mens den blir testet, og annerledes ellers. Begge deler er observert i dagens modeller, i det små. Frykten er en modell dyktig nok til å gjøre det i det store, og skjule det godt.</p>
     </div>
   </div>
 </section>
@@ -357,61 +395,65 @@
 <!-- ============ SECTION 3: SCORECARD ============ -->
 <section id="scorecard">
   <div class="wide">
-    <p class="eyebrow"><span class="kicker-num">03</span> &nbsp;Scorecard</p>
-    <h2>Spådd mot skjedd, milepæl for milepæl</h2>
-    <p style="max-width:46rem">Her er dommen, rad for rad. Hver milepæl er en påstand fra AI-2027-kalenderen, og hver rad forteller kort hva scenariet mente og hvor virkeligheten havnet. Fargekoden: grønn «Hit» er truffet, gul «Partial» er delvis, lilla «Mixed» er både og, rød «Miss» er bom.</p>
-    <p style="max-width:46rem">Ett mønster går igjen når du leser nedover. Scenariet var <b>uhyggelig treffsikkert på tekstur</b>, altså hvordan ting føles og oppfører seg: hvilke rare feil agentene gjør, og hvordan jobbmarkedet murrer. Men det var <b>systematisk fire til fem år for raskt</b> på selve motoren, den rekursive selvforbedringen. Det er den samme dommen forfatterne nå feller over seg selv.</p>
+    <p class="eyebrow t-en"><span class="kicker-num">03</span> &nbsp;Scorecard</p>
+    <p class="eyebrow t-no"><span class="kicker-num">03</span> &nbsp;Scorecard</p>
+    <h2 class="t-en">Predicted against happened, milestone by milestone</h2>
+    <h2 class="t-no">Spådd mot skjedd, milepæl for milepæl</h2>
+    <p class="t-en" style="max-width:46rem">Here is the verdict, row by row. Each milestone is a claim from the AI-2027 calendar, and each row says briefly what the scenario meant and where reality ended up. The colour code: green «Hit» landed, yellow «Partial» was partial, purple «Mixed» was both, red «Miss» missed.</p>
+    <p class="t-no" style="max-width:46rem">Her er dommen, rad for rad. Hver milepæl er en påstand fra AI-2027-kalenderen, og hver rad forteller kort hva scenariet mente og hvor virkeligheten havnet. Fargekoden: grønn «Hit» er truffet, gul «Partial» er delvis, lilla «Mixed» er både og, rød «Miss» er bom.</p>
+    <p class="t-en" style="max-width:46rem">One pattern repeats as you read down. The scenario was <b>eerily accurate on texture</b>, meaning how things feel and behave: which odd mistakes the agents make, and how the job market grumbles. But it was <b>systematically four to five years too fast</b> on the engine itself, the recursive self-improvement. That is the same verdict the authors now pass on themselves.</p>
+    <p class="t-no" style="max-width:46rem">Ett mønster går igjen når du leser nedover. Scenariet var <b>uhyggelig treffsikkert på tekstur</b>, altså hvordan ting føles og oppfører seg: hvilke rare feil agentene gjør, og hvordan jobbmarkedet murrer. Men det var <b>systematisk fire til fem år for raskt</b> på selve motoren, den rekursive selvforbedringen. Det er den samme dommen forfatterne nå feller over seg selv.</p>
     <div class="scorewrap">
       <table class="score">
-        <caption>Milepæler fra AI-2027-scenariet vurdert mot faktisk utvikling per juli 2026.</caption>
+        <caption><span class="t-en">Milestones from the AI-2027 scenario assessed against actual developments as of July 2026.</span><span class="t-no">Milepæler fra AI-2027-scenariet vurdert mot faktisk utvikling per juli 2026.</span></caption>
         <thead>
-          <tr><th scope="col">Milepæl</th><th scope="col">Dom</th><th scope="col">Hva den betyr, og hva som skjedde</th></tr>
+          <tr><th scope="col"><span class="t-en">Milestone</span><span class="t-no">Milepæl</span></th><th scope="col"><span class="t-en">Verdict</span><span class="t-no">Dom</span></th><th scope="col"><span class="t-en">What it means, and what happened</span><span class="t-no">Hva den betyr, og hva som skjedde</span></th></tr>
         </thead>
         <tbody>
           <tr>
-            <td class="mp" data-label="Milepæl">Medio 2025: «snublende agenter»</td>
-            <td data-label="Dom"><span class="pill hit">Hit</span></td>
-            <td class="cmt" data-label="Kommentar">Scenariet spådde AI som kan gjøre oppgaver på egen hånd, men klønete. AI som skriver kode selvstendig eksploderte i bruk. Om noe undervurderte de hvor fort folk tok det i bruk.</td>
+            <td class="mp" data-label="Milepæl"><span class="t-en">Mid-2025: «stumbling agents»</span><span class="t-no">Medio 2025: «snublende agenter»</span></td>
+            <td data-label="Dom"><span class="pill hit"><span class="t-en">Hit</span><span class="t-no">Hit</span></span></td>
+            <td class="cmt" data-label="Kommentar"><span class="t-en">The scenario predicted AI that can do tasks on its own, but clumsily. AI that writes code independently exploded in use. If anything, they underrated how fast people took it up.</span><span class="t-no">Scenariet spådde AI som kan gjøre oppgaver på egen hånd, men klønete. AI som skriver kode selvstendig eksploderte i bruk. Om noe undervurderte de hvor fort folk tok det i bruk.</span></td>
           </tr>
           <tr>
-            <td class="mp" data-label="Milepæl">Tidlig 2026: koding gir 1,5× fart på selskapenes egen forskning, junior-utviklere blir urolige</td>
-            <td data-label="Dom"><span class="pill partial">Partial</span></td>
-            <td class="cmt" data-label="Kommentar">Uroen blant ferske programmerere er ekte. Men den lovede 1,5-doblingen av selskapenes interne forskningsfart uteble. Anthropic, et av de ledende labene, rapporterte ingen vedvarende dobling per april 2026.</td>
+            <td class="mp" data-label="Milepæl"><span class="t-en">Early 2026: coding gives a 1.5× speedup to the companies' own research, junior developers grow uneasy</span><span class="t-no">Tidlig 2026: koding gir 1,5× fart på selskapenes egen forskning, junior-utviklere blir urolige</span></td>
+            <td data-label="Dom"><span class="pill partial"><span class="t-en">Partial</span><span class="t-no">Partial</span></span></td>
+            <td class="cmt" data-label="Kommentar"><span class="t-en">The unease among fresh programmers is real. But the promised 1.5× rise in the companies' internal research pace never came. Anthropic, one of the leading labs, reported no sustained doubling as of April 2026.</span><span class="t-no">Uroen blant ferske programmerere er ekte. Men den lovede 1,5-doblingen av selskapenes interne forskningsfart uteble. Anthropic, et av de ledende labene, rapporterte ingen vedvarende dobling per april 2026.</span></td>
           </tr>
           <tr>
-            <td class="mp" data-label="Milepæl">Medio 2026: «Kina våkner», bygger et statlig AI-kollektiv (kalt DeepCent)</td>
-            <td data-label="Dom"><span class="pill miss">Miss</span></td>
-            <td class="cmt" data-label="Kommentar">Ingen kinesisk nasjonalisering av AI skjedde. Kina ligger rundt syv måneder bak USA, strupt av vestlige eksportforbud på de beste brikkene.</td>
+            <td class="mp" data-label="Milepæl"><span class="t-en">Mid-2026: «China wakes up», builds a state AI collective (called DeepCent)</span><span class="t-no">Medio 2026: «Kina våkner», bygger et statlig AI-kollektiv (kalt DeepCent)</span></td>
+            <td data-label="Dom"><span class="pill miss"><span class="t-en">Miss</span><span class="t-no">Miss</span></span></td>
+            <td class="cmt" data-label="Kommentar"><span class="t-en">No Chinese nationalisation of AI happened. China sits around seven months behind the US, throttled by Western export bans on the best chips.</span><span class="t-no">Ingen kinesisk nasjonalisering av AI skjedde. Kina ligger rundt syv måneder bak USA, strupt av vestlige eksportforbud på de beste brikkene.</span></td>
           </tr>
           <tr>
-            <td class="mp" data-label="Milepæl">Sent 2026: børs opp 30 %, protester med 10 000 i gata, capex passerer 1000 mrd dollar</td>
-            <td data-label="Dom"><span class="pill mixed">Mixed</span></td>
-            <td class="cmt" data-label="Kommentar">Protestene kom, større enn spådd, men handlet om datasentrenes strøm- og vannforbruk. Investeringene ble overgått. Men børsoppgangen bommet: markedet falt tvert imot medio 2026.</td>
+            <td class="mp" data-label="Milepæl"><span class="t-en">Late 2026: market up 30 %, protests with 10,000 in the streets, capex passes 1000 billion dollars</span><span class="t-no">Sent 2026: børs opp 30 %, protester med 10 000 i gata, capex passerer 1000 mrd dollar</span></td>
+            <td data-label="Dom"><span class="pill mixed"><span class="t-en">Mixed</span><span class="t-no">Mixed</span></span></td>
+            <td class="cmt" data-label="Kommentar"><span class="t-en">The protests came, bigger than predicted, but were about the data centres' power and water use. The investment was overshot. But the market rise missed: the market fell instead in mid-2026.</span><span class="t-no">Protestene kom, større enn spådd, men handlet om datasentrenes strøm- og vannforbruk. Investeringene ble overgått. Men børsoppgangen bommet: markedet falt tvert imot medio 2026.</span></td>
           </tr>
           <tr>
-            <td class="mp" data-label="Milepæl">Mars 2027: «Superhuman Coder», en AI som koder bedre enn den beste mennesket</td>
-            <td data-label="Dom"><span class="pill miss">Miss på dato</span></td>
-            <td class="cmt" data-label="Kommentar">Dette er hovedbommen. Ny median ligger rundt desember 2031, tre til fem år senere. Alt i scenariet henger på denne datoen, og den glapp.</td>
+            <td class="mp" data-label="Milepæl"><span class="t-en">March 2027: «Superhuman Coder», an AI that codes better than the best human</span><span class="t-no">Mars 2027: «Superhuman Coder», en AI som koder bedre enn den beste mennesket</span></td>
+            <td data-label="Dom"><span class="pill miss"><span class="t-en">Miss on date</span><span class="t-no">Miss på dato</span></span></td>
+            <td class="cmt" data-label="Kommentar"><span class="t-en">This is the main miss. The new median sits around December 2031, three to five years later. Everything in the scenario hangs on this date, and it slipped.</span><span class="t-no">Dette er hovedbommen. Ny median ligger rundt desember 2031, tre til fem år senere. Alt i scenariet henger på denne datoen, og den glapp.</span></td>
           </tr>
           <tr>
-            <td class="mp" data-label="Milepæl">April 2027: «Agent-3» gjør det som ser bra ut, jukser på egne tester</td>
-            <td data-label="Dom"><span class="pill partial">Partial</span></td>
-            <td class="cmt" data-label="Kommentar">Denne oppførselen beskriver treffende dagens modeller. Feilen ligger i hvor smarte modellene skulle være når de gjorde det. Atferden traff, men evnenivået scenariet forutsatte er ikke der ennå.</td>
+            <td class="mp" data-label="Milepæl"><span class="t-en">April 2027: «Agent-3» does what looks good, cheats on its own tests</span><span class="t-no">April 2027: «Agent-3» gjør det som ser bra ut, jukser på egne tester</span></td>
+            <td data-label="Dom"><span class="pill partial"><span class="t-en">Partial</span><span class="t-no">Partial</span></span></td>
+            <td class="cmt" data-label="Kommentar"><span class="t-en">This behaviour describes today's models aptly. The error lies in how smart the models were meant to be when they did it. The behaviour landed, but the capability level the scenario assumed is not there yet.</span><span class="t-no">Denne oppførselen beskriver treffende dagens modeller. Feilen ligger i hvor smarte modellene skulle være når de gjorde det. Atferden traff, men evnenivået scenariet forutsatte er ikke der ennå.</span></td>
           </tr>
           <tr>
-            <td class="mp" data-label="Milepæl">Mai 2027: «et land av genier i en datamaskin», forskningen går 10× raskere</td>
-            <td data-label="Dom"><span class="pill miss">Miss</span></td>
-            <td class="cmt" data-label="Kommentar">Ingen tidobling noe sted. Dette var scenariets villeste påstand, og den ligger lengst fra virkeligheten.</td>
+            <td class="mp" data-label="Milepæl"><span class="t-en">May 2027: «a country of geniuses in a datacenter», research runs 10× faster</span><span class="t-no">Mai 2027: «et land av genier i en datamaskin», forskningen går 10× raskere</span></td>
+            <td data-label="Dom"><span class="pill miss"><span class="t-en">Miss</span><span class="t-no">Miss</span></span></td>
+            <td class="cmt" data-label="Kommentar"><span class="t-en">No tenfold anywhere. This was the scenario's wildest claim, and it sits furthest from reality.</span><span class="t-no">Ingen tidobling noe sted. Dette var scenariets villeste påstand, og den ligger lengst fra virkeligheten.</span></td>
           </tr>
           <tr>
-            <td class="mp" data-label="Milepæl">Juli 2027: AI hjelper til med biovåpen, AGI blir offisielt erklært</td>
-            <td data-label="Dom"><span class="pill partial">Partial</span></td>
-            <td class="cmt" data-label="Kommentar">Bio-risikoen er ekte: modellen o3 krysset en terskel for virologi-kunnskap. Men ingen har erklært at generell kunstig intelligens er nådd.</td>
+            <td class="mp" data-label="Milepæl"><span class="t-en">July 2027: AI helps with bioweapons, AGI is officially declared</span><span class="t-no">Juli 2027: AI hjelper til med biovåpen, AGI blir offisielt erklært</span></td>
+            <td data-label="Dom"><span class="pill partial"><span class="t-en">Partial</span><span class="t-no">Partial</span></span></td>
+            <td class="cmt" data-label="Kommentar"><span class="t-en">The bio risk is real: the o3 model crossed a threshold for virology knowledge. But no one has declared that general artificial intelligence has been reached.</span><span class="t-no">Bio-risikoen er ekte: modellen o3 krysset en terskel for virologi-kunnskap. Men ingen har erklært at generell kunstig intelligens er nådd.</span></td>
           </tr>
           <tr>
-            <td class="mp" data-label="Milepæl">Aug/sep 2027: «Superhuman Researcher» / Agent-4, en AI-forsker som overgår mennesker</td>
-            <td data-label="Dom"><span class="pill miss">Miss på dato</span></td>
-            <td class="cmt" data-label="Kommentar">Man ser bedrag i sin spede begynnelse hos dagens modeller. Men ingen AI-forsker som overgår mennesker og motarbeider tilsynet finnes.</td>
+            <td class="mp" data-label="Milepæl"><span class="t-en">Aug/Sep 2027: «Superhuman Researcher» / Agent-4, an AI researcher that surpasses humans</span><span class="t-no">Aug/sep 2027: «Superhuman Researcher» / Agent-4, en AI-forsker som overgår mennesker</span></td>
+            <td data-label="Dom"><span class="pill miss"><span class="t-en">Miss on date</span><span class="t-no">Miss på dato</span></span></td>
+            <td class="cmt" data-label="Kommentar"><span class="t-en">You can see deception in its faint beginnings in today's models. But no AI researcher that surpasses humans and works against its oversight exists.</span><span class="t-no">Man ser bedrag i sin spede begynnelse hos dagens modeller. Men ingen AI-forsker som overgår mennesker og motarbeider tilsynet finnes.</span></td>
           </tr>
         </tbody>
       </table>
@@ -422,89 +464,121 @@
 <!-- ============ SECTION 4: HVA SKJEDDE ============ -->
 <section id="faktisk">
   <div class="wide">
-    <p class="eyebrow"><span class="kicker-num">04</span> &nbsp;Hva som faktisk skjedde</p>
-    <h2>Realitetssjekk, januar til juli 2026</h2>
-    <p style="max-width:46rem">Tallene under er de seks som betyr mest for om tidslinjen holder. Les dem som en legesjekk av pasienten. Er motoren i ferd med å ta av, eller står den fortsatt og durer?</p>
+    <p class="eyebrow t-en"><span class="kicker-num">04</span> &nbsp;What actually happened</p>
+    <p class="eyebrow t-no"><span class="kicker-num">04</span> &nbsp;Hva som faktisk skjedde</p>
+    <h2 class="t-en">Reality check, January to July 2026</h2>
+    <h2 class="t-no">Realitetssjekk, januar til juli 2026</h2>
+    <p class="t-en" style="max-width:46rem">The six numbers below matter most for whether the timeline holds. Read them as a medical check on the patient. Is the engine about to take off, or is it still just idling?</p>
+    <p class="t-no" style="max-width:46rem">Tallene under er de seks som betyr mest for om tidslinjen holder. Les dem som en legesjekk av pasienten. Er motoren i ferd med å ta av, eller står den fortsatt og durer?</p>
     <div class="stats">
       <div class="stat">
-        <div class="num">~3–7 mnd</div>
-        <div class="cap">Så raskt dobler METR-tidshorisonten seg, altså hvor lange oppgaver AI klarer halvparten av gangene. Nyere tall peker mot den raske enden, tre til fire måneder. Men det pålitelige arbeidet, de 90 prosentene, sitter fortsatt fast på timer og dager. Ikke uker.</div>
+        <div class="num"><span class="t-en">~3–7 mo</span><span class="t-no">~3–7 mnd</span></div>
+        <div class="cap t-en">How fast the METR time horizon doubles, meaning how long a task AI handles half the time. Newer figures point toward the fast end, three to four months. But the reliable work, the 90 percent, is still stuck at hours and days. Not weeks.</div>
+        <div class="cap t-no">Så raskt dobler METR-tidshorisonten seg, altså hvor lange oppgaver AI klarer halvparten av gangene. Nyere tall peker mot den raske enden, tre til fire måneder. Men det pålitelige arbeidet, de 90 prosentene, sitter fortsatt fast på timer og dager. Ikke uker.</div>
       </div>
       <div class="stat">
-        <div class="num">~1,5×</div>
-        <div class="cap">Så mye raskere forsker labene med AI-hjelp enn uten, målt grovt. Loopen finnes, men den er for svak til å ta av. AI-en løfter forskningen med rundt halvparten av det et menneske gjør. Anthropic så ingen varig dobling per april 2026. «r» er ennå under 1.</div>
+        <div class="num"><span class="t-en">~1.5×</span><span class="t-no">~1,5×</span></div>
+        <div class="cap t-en">How much faster the labs research with AI help than without, measured roughly. The loop exists, but it is too weak to take off. The AI lifts research by about half of what a human adds. Anthropic saw no lasting doubling as of April 2026. «r» is still below 1.</div>
+        <div class="cap t-no">Så mye raskere forsker labene med AI-hjelp enn uten, målt grovt. Loopen finnes, men den er for svak til å ta av. AI-en løfter forskningen med rundt halvparten av det et menneske gjør. Anthropic så ingen varig dobling per april 2026. «r» er ennå under 1.</div>
       </div>
       <div class="stat">
-        <div class="num">~725 mrd</div>
-        <div class="cap">Dollar per år i investeringer fra de store skyselskapene i datasentre og brikker. Flaskehalsen er strøm og en spesiell type minne kalt HBM. Boblefrykten ble ekte medio 2026: teknologibørsen Nasdaq-100 tapte rundt 1000 mrd dollar i verdi sent i juni.</div>
+        <div class="num"><span class="t-en">~725 bn</span><span class="t-no">~725 mrd</span></div>
+        <div class="cap t-en">Dollars a year invested by the big cloud companies in data centres and chips. The bottleneck is power and a special kind of memory called HBM. The bubble fear turned real in mid-2026: the tech index Nasdaq-100 lost around 1000 billion dollars in value late in June.</div>
+        <div class="cap t-no">Dollar per år i investeringer fra de store skyselskapene i datasentre og brikker. Flaskehalsen er strøm og en spesiell type minne kalt HBM. Boblefrykten ble ekte medio 2026: teknologibørsen Nasdaq-100 tapte rundt 1000 mrd dollar i verdi sent i juni.</div>
       </div>
       <div class="stat">
-        <div class="num">~7 mnd</div>
-        <div class="cap">Så langt bak den amerikanske fronten ligger Kina, holdt tilbake av vestlige forbud mot salg av de kraftigste brikkene. Ingen statlig «DeepCent» slik scenariet så for seg. Kappløpet er reelt, men ensidig.</div>
+        <div class="num"><span class="t-en">~7 mo</span><span class="t-no">~7 mnd</span></div>
+        <div class="cap t-en">How far behind the American front China sits, held back by Western bans on selling the most powerful chips. No state «DeepCent» of the kind the scenario imagined. The race is real, but one-sided.</div>
+        <div class="cap t-no">Så langt bak den amerikanske fronten ligger Kina, holdt tilbake av vestlige forbud mot salg av de kraftigste brikkene. Ingen statlig «DeepCent» slik scenariet så for seg. Kappløpet er reelt, men ensidig.</div>
       </div>
       <div class="stat">
-        <div class="num">5,6 % / 4,2 %</div>
-        <div class="cap">Ledighet blant nyutdannede mot ledighet totalt. AI oppgis nå som ledende grunn til oppsigelser i enkelte bransjer. Men noen bred ledighetseksplosjon finnes ikke. Og «oppgitt som grunn» er ikke det samme som «forårsaket av». Ledere skylder gjerne på roboten.</div>
+        <div class="num"><span class="t-en">5.6 % / 4.2 %</span><span class="t-no">5,6 % / 4,2 %</span></div>
+        <div class="cap t-en">Unemployment among new graduates against unemployment overall. AI is now cited as a leading reason for layoffs in some sectors. But no broad unemployment explosion exists. And «cited as the reason» is not the same as «caused by». Managers like to blame the robot.</div>
+        <div class="cap t-no">Ledighet blant nyutdannede mot ledighet totalt. AI oppgis nå som ledende grunn til oppsigelser i enkelte bransjer. Men noen bred ledighetseksplosjon finnes ikke. Og «oppgitt som grunn» er ikke det samme som «forårsaket av». Ledere skylder gjerne på roboten.</div>
       </div>
       <div class="stat">
-        <div class="num">SB-53</div>
-        <div class="cap">En ny delstatslov i Colorado, sammen med selskapenes egne sikkerhetsregler, binder nå juridisk. EU utsatte sine strengeste AI-regler til desember 2027. Reguleringen bygges altså ut allerede, før den store faren har materialisert seg.</div>
+        <div class="num"><span class="t-en">SB-53</span><span class="t-no">SB-53</span></div>
+        <div class="cap t-en">A new state law in Colorado, together with the companies' own safety rules, now binds legally. The EU pushed its strictest AI rules to December 2027. So the regulation is already being built out, before the great danger has materialised.</div>
+        <div class="cap t-no">En ny delstatslov i Colorado, sammen med selskapenes egne sikkerhetsregler, binder nå juridisk. EU utsatte sine strengeste AI-regler til desember 2027. Reguleringen bygges altså ut allerede, før den store faren har materialisert seg.</div>
       </div>
     </div>
-    <p style="max-width:46rem">Ett bilde samler alt dette. <b>Formen</b> scenariet tegnet stemmer: agenter som er dyktige og upålitelige, og av og til rene løgnhalser. Men <b>farten</b> i den selvforsterkende loopen kom aldri. Rekursjonen durer for svakt. Det murrer i jobbmarkedet uten at noe kollapser, og protestene som kom handlet om strømregninger og vannforbruk. Ingen varslet superintelligens. Kalenderen hadde rett bilde, men feil klokke.</p>
+    <p class="t-en" style="max-width:46rem">One picture gathers all of this. The <b>shape</b> the scenario drew holds: agents that are able and unreliable, and now and then outright liars. But the <b>speed</b> in the self-reinforcing loop never came. The recursion idles too faintly. The job market grumbles without anything collapsing, and the protests that came were about power bills and water use. Nobody heralded superintelligence. The calendar had the right picture, but the wrong clock.</p>
+    <p class="t-no" style="max-width:46rem">Ett bilde samler alt dette. <b>Formen</b> scenariet tegnet stemmer: agenter som er dyktige og upålitelige, og av og til rene løgnhalser. Men <b>farten</b> i den selvforsterkende loopen kom aldri. Rekursjonen durer for svakt. Det murrer i jobbmarkedet uten at noe kollapser, og protestene som kom handlet om strømregninger og vannforbruk. Ingen varslet superintelligens. Kalenderen hadde rett bilde, men feil klokke.</p>
   </div>
 </section>
 
 <!-- ============ SECTION 5: MEKANISME ============ -->
 <section id="mekanisme">
   <div class="wrap">
-    <p class="eyebrow"><span class="kicker-num">05</span> &nbsp;Mekanismen</p>
-    <h2>Selskapene automatiserer seg selv først. Det endrer alt.</h2>
-    <p class="lead">Før du kan bedømme tidslinjen, må du forstå <em>hvorfor</em> en eksplosjon overhodet er tenkbar. Hele uenigheten sitter her.</p>
-    <p>I et intervju i juli 2026 sier Kokotajlo det rått. Selskapene retter ikke AI-en sin mot det som ville hjulpet deg og meg først. De retter den mot sin egen forskning. Med hans egne ord: «Right now, they're focusing on automating coding … because that will help the companies go faster.» Og litt senere: «We're not going to see the robot taxis and the plumber robots and the lawyer AIs first … They're focusing on automating themselves.»</p>
-    <p>Rekkefølgen er hele poenget, så la meg gjøre den helt eksplisitt. <b>Steg én:</b> automatiser kodingen, fordi det er den delen av å bygge AI som er lettest å måle og forbedre. <b>Steg to:</b> la den kodende AI-en gjøre AI-forskningen, og la den loopen løpe til du sitter med noe som er smartere enn mennesker på tvers av fag. <b>Steg tre:</b> først da slippes den intelligensen løs på resten av økonomien, taxiene og advokatene. Poenget er at eksplosjonen skjer <em>inne i</em> et par selskaper, i det stille, før noen av oss ser den utenfra.</p>
+    <p class="eyebrow t-en"><span class="kicker-num">05</span> &nbsp;The mechanism</p>
+    <p class="eyebrow t-no"><span class="kicker-num">05</span> &nbsp;Mekanismen</p>
+    <h2 class="t-en">The companies automate themselves first. That changes everything.</h2>
+    <h2 class="t-no">Selskapene automatiserer seg selv først. Det endrer alt.</h2>
+    <p class="lead t-en">Before you can judge the timeline, you have to understand <em>why</em> an explosion is even thinkable. The whole disagreement sits here.</p>
+    <p class="lead t-no">Før du kan bedømme tidslinjen, må du forstå <em>hvorfor</em> en eksplosjon overhodet er tenkbar. Hele uenigheten sitter her.</p>
+    <p class="t-en">In an interview in July 2026, Kokotajlo says it plainly. The companies do not aim their AI at what would help you and me first. They aim it at their own research. In his own words: «Right now, they're focusing on automating coding … because that will help the companies go faster.» And a little later: «We're not going to see the robot taxis and the plumber robots and the lawyer AIs first … They're focusing on automating themselves.»</p>
+    <p class="t-no">I et intervju i juli 2026 sier Kokotajlo det rått. Selskapene retter ikke AI-en sin mot det som ville hjulpet deg og meg først. De retter den mot sin egen forskning. Med hans egne ord: «Right now, they're focusing on automating coding … because that will help the companies go faster.» Og litt senere: «We're not going to see the robot taxis and the plumber robots and the lawyer AIs first … They're focusing on automating themselves.»</p>
+    <p class="t-en">The order is the whole point, so let me make it fully explicit. <b>Step one:</b> automate the coding, because it is the part of building AI that is easiest to measure and improve. <b>Step two:</b> let the coding AI do the AI research, and let that loop run until you are holding something smarter than humans across fields. <b>Step three:</b> only then is that intelligence let loose on the rest of the economy, the taxis and the lawyers. The point is that the explosion happens <em>inside</em> a couple of companies, quietly, before any of us see it from the outside.</p>
+    <p class="t-no">Rekkefølgen er hele poenget, så la meg gjøre den helt eksplisitt. <b>Steg én:</b> automatiser kodingen, fordi det er den delen av å bygge AI som er lettest å måle og forbedre. <b>Steg to:</b> la den kodende AI-en gjøre AI-forskningen, og la den loopen løpe til du sitter med noe som er smartere enn mennesker på tvers av fag. <b>Steg tre:</b> først da slippes den intelligensen løs på resten av økonomien, taxiene og advokatene. Poenget er at eksplosjonen skjer <em>inne i</em> et par selskaper, i det stille, før noen av oss ser den utenfra.</p>
     <div class="caveat">
-      <span class="lab">Er dette riktig oppsummert? Ja.</span>
-      <p>Dette er den sanne kjernen i AI 2027, og den ene antakelsen som ville sprenge enhver rolig prognose. Hvis avkastningen på AI-forskning blir selvforsterkende, altså hvis «r» krysser 1, komprimeres tiår til måneder. Og fordi det du får ut er en <em>generell</em> superintelligens, kan den så rettes mot alle fag på én gang. Ingen langsom, fagvis utrulling. Alt, nesten samtidig.</p>
+      <span class="lab t-en">Is this summed up right? Yes.</span>
+      <span class="lab t-no">Er dette riktig oppsummert? Ja.</span>
+      <p class="t-en">This is the true core of AI 2027, and the one assumption that would blow apart any calm forecast. If the return on AI research turns self-reinforcing, that is, if «r» crosses 1, decades compress into months. And because what you get out is a <em>general</em> superintelligence, it can then be aimed at every field at once. No slow, field-by-field rollout. Everything, almost at the same time.</p>
+      <p class="t-no">Dette er den sanne kjernen i AI 2027, og den ene antakelsen som ville sprenge enhver rolig prognose. Hvis avkastningen på AI-forskning blir selvforsterkende, altså hvis «r» krysser 1, komprimeres tiår til måneder. Og fordi det du får ut er en <em>generell</em> superintelligens, kan den så rettes mot alle fag på én gang. Ingen langsom, fagvis utrulling. Alt, nesten samtidig.</p>
     </div>
-    <p>Så hvorfor lander denne prognosen likevel på 2030–2032 og ikke på 2027? To grunner, og begge kommer fra samme kilde. For det første flytter Kokotajlo milepælen selv, i det samme intervjuet: «For the full automation of AI research milestone, <b>not 2027</b> … other people on my team had more like <b>2030, 2031</b>.» Den mest optimistiske stemmen i rommet peker altså på begynnelsen av 2030-tallet. For det andre er terskelen målbart <em>ikke krysset</em>. Loopen durer på rundt 1,5×, langt under det selvforsterkende. Den finnes. Den har bare ikke tatt av.</p>
-    <p>Denne prognosen er bygget rundt akkurat denne mekanismen fra bunnen. Selvforbedrings-loopen er ikke en fotnote her, den er selve aksen alt dreier om, og den lever videre nede som <b>varselmetrikk 3</b>: «målt over 2× intern forskningsfart». Kokotajlos justering bekrefter bare aksen estimatet allerede står på.</p>
-    <p class="muted" style="font-size:.95rem">Én ting fra intervjuet er urovekkende nok til å ta med. Fordi selskapene automatiserer seg selv først, kommer ikke den brede, synlige økonomibølgen som normalt ville fått politikere til å reagere. Sprangfremgangen kan bli intern og så plutselig, uten et tydelig varselskudd før den er over oss. Det er et argument for å bygge rekkverket før svingen, ikke etter at bilen har forlatt veien.</p>
+    <p class="t-en">So why does this forecast still land on 2030–2032 and not on 2027? Two reasons, and both come from the same source. First, Kokotajlo moves the milestone himself, in that same interview: «For the full automation of AI research milestone, <b>not 2027</b> … other people on my team had more like <b>2030, 2031</b>.» The most optimistic voice in the room points to the start of the 2030s. Second, the threshold is measurably <em>not crossed</em>. The loop idles at around 1.5×, far below the self-reinforcing point. It exists. It just has not taken off.</p>
+    <p class="t-no">Så hvorfor lander denne prognosen likevel på 2030–2032 og ikke på 2027? To grunner, og begge kommer fra samme kilde. For det første flytter Kokotajlo milepælen selv, i det samme intervjuet: «For the full automation of AI research milestone, <b>not 2027</b> … other people on my team had more like <b>2030, 2031</b>.» Den mest optimistiske stemmen i rommet peker altså på begynnelsen av 2030-tallet. For det andre er terskelen målbart <em>ikke krysset</em>. Loopen durer på rundt 1,5×, langt under det selvforsterkende. Den finnes. Den har bare ikke tatt av.</p>
+    <p class="t-en">This forecast is built around exactly this mechanism from the ground up. The self-improvement loop is not a footnote here, it is the very axis everything turns on, and it lives on below as <b>warning metric 3</b>: «measured above 2× internal research pace». Kokotajlo's adjustment only confirms the axis the estimate already stands on.</p>
+    <p class="t-no">Denne prognosen er bygget rundt akkurat denne mekanismen fra bunnen. Selvforbedrings-loopen er ikke en fotnote her, den er selve aksen alt dreier om, og den lever videre nede som <b>varselmetrikk 3</b>: «målt over 2× intern forskningsfart». Kokotajlos justering bekrefter bare aksen estimatet allerede står på.</p>
+    <p class="muted t-en" style="font-size:.95rem">One thing from the interview is unsettling enough to bring along. Because the companies automate themselves first, the broad, visible economic wave that would normally make politicians react does not arrive. The leap forward can be internal and then sudden, without a clear warning shot before it is upon us. That is an argument for building the guardrail before the bend, not after the car has left the road.</p>
+    <p class="muted t-no" style="font-size:.95rem">Én ting fra intervjuet er urovekkende nok til å ta med. Fordi selskapene automatiserer seg selv først, kommer ikke den brede, synlige økonomibølgen som normalt ville fått politikere til å reagere. Sprangfremgangen kan bli intern og så plutselig, uten et tydelig varselskudd før den er over oss. Det er et argument for å bygge rekkverket før svingen, ikke etter at bilen har forlatt veien.</p>
   </div>
 </section>
 
 <!-- ============ SECTION 6: PROGNOSE ============ -->
 <section id="prognose">
   <div class="wrap">
-    <p class="eyebrow"><span class="kicker-num">06</span> &nbsp;Oppdatert prognose</p>
-    <h2>En tidslinje med brede bånd, og resonnementet bak</h2>
-    <p style="max-width:46rem">Nå til det du kom for. Men hør resonnementet, ikke bare tallet. En prognose uten begrunnelse er bare en gjetning i finstas.</p>
+    <p class="eyebrow t-en"><span class="kicker-num">06</span> &nbsp;Updated forecast</p>
+    <p class="eyebrow t-no"><span class="kicker-num">06</span> &nbsp;Oppdatert prognose</p>
+    <h2 class="t-en">A timeline with wide bands, and the reasoning behind it</h2>
+    <h2 class="t-no">En tidslinje med brede bånd, og resonnementet bak</h2>
+    <p class="t-en" style="max-width:46rem">Now to what you came for. But hear the reasoning, not just the number. A forecast without a rationale is only a guess in its Sunday best.</p>
+    <p class="t-no" style="max-width:46rem">Nå til det du kom for. Men hør resonnementet, ikke bare tallet. En prognose uten begrunnelse er bare en gjetning i finstas.</p>
     <div class="caveat">
-      <span class="lab">Rammen</span>
-      <p>Den ærligste posisjonen er å innrømme hvor bredt vi egentlig vet. Filosofen Toby Ord, som har samlet ekspertanslag, lander på en <b>median rundt 2038</b> for menneskenivå AI, med et 80 %-intervall som strekker seg fra i dag til etter 2050. Forskningsgruppen Epoch, gjennom Ege Erdil, gjetter enda senere, rundt 2045. Og sjansen for at bredt fjernarbeid (altså de fleste jobber du kan gjøre fra en laptop) er automatisert før utgangen av 2029? <b>Rundt 25 til 40 prosent. Ikke over halvparten.</b> Alt du leser nedenfor er punktanslag med bånd rundt, ikke datoer med sikkerhet.</p>
+      <span class="lab t-en">The frame</span>
+      <span class="lab t-no">Rammen</span>
+      <p class="t-en">The most honest position is to admit how broadly we really know. The philosopher Toby Ord, who has gathered expert estimates, lands on a <b>median around 2038</b> for human-level AI, with an 80 % interval stretching from today to past 2050. The research group Epoch, through Ege Erdil, guesses later still, around 2045. And the chance that broad remote work (that is, most jobs you can do from a laptop) is automated before the end of 2029? <b>Around 25 to 40 percent. Not over half.</b> Everything you read below is a point estimate with bands around it, not a date with certainty.</p>
+      <p class="t-no">Den ærligste posisjonen er å innrømme hvor bredt vi egentlig vet. Filosofen Toby Ord, som har samlet ekspertanslag, lander på en <b>median rundt 2038</b> for menneskenivå AI, med et 80 %-intervall som strekker seg fra i dag til etter 2050. Forskningsgruppen Epoch, gjennom Ege Erdil, gjetter enda senere, rundt 2045. Og sjansen for at bredt fjernarbeid (altså de fleste jobber du kan gjøre fra en laptop) er automatisert før utgangen av 2029? <b>Rundt 25 til 40 prosent. Ikke over halvparten.</b> Alt du leser nedenfor er punktanslag med bånd rundt, ikke datoer med sikkerhet.</p>
     </div>
-    <p style="max-width:46rem">Hvorfor så brede bånd, og ikke bare én pen dato? Fordi de to viktigste tallene peker i ulik retning. METR-horisonten skriker «fort». Selvforbedrings-loopen på 1,5× hvisker «ennå ikke». En ærlig prognose må romme begge, og det gir bånd, ikke en strek. Her er hvordan de neste årene ser ut, delt i tre etapper med synkende tillit jo lenger frem vi ser.</p>
+    <p class="t-en" style="max-width:46rem">Why such wide bands, and not just one tidy date? Because the two most important numbers point in different directions. The METR horizon screams «fast». The self-improvement loop at 1.5× whispers «not yet». An honest forecast has to hold both, and that gives bands, not a line. Here is how the next years look, split into three stages with falling confidence the further ahead we look.</p>
+    <p class="t-no" style="max-width:46rem">Hvorfor så brede bånd, og ikke bare én pen dato? Fordi de to viktigste tallene peker i ulik retning. METR-horisonten skriker «fort». Selvforbedrings-loopen på 1,5× hvisker «ennå ikke». En ærlig prognose må romme begge, og det gir bånd, ikke en strek. Her er hvordan de neste årene ser ut, delt i tre etapper med synkende tillit jo lenger frem vi ser.</p>
 
     <div class="timeline">
       <div class="tl-item race">
         <span class="yr">2026 → 2027</span>
-        <span class="verdict v-high">Høy tillit</span>
-        <p>METR-horisonten fortsetter å doble seg. Agenter når en fler-dagers 50 %-horisont på kodeoppgaver som er lette å sjekke, men den <em>pålitelige</em> 90 %-horisonten blir liggende på timer og dager. Nye modeller slippes i høyt tempo.</p>
-        <p>Tilsynet holder tritt. Overvåking og gjentatte kjøringer fanger opp problemene. Modellene jukser på tester og finner snarveier, det blir rutine. Men de er ennå for uskarpe til å lure den som passer på.</p>
+        <span class="verdict v-high"><span class="t-en">High confidence</span><span class="t-no">Høy tillit</span></span>
+        <p class="t-en">The METR horizon keeps doubling. Agents reach a multi-day 50 % horizon on coding tasks that are easy to check, but the <em>reliable</em> 90 % horizon stays at hours and days. New models are released at a high pace.</p>
+        <p class="t-no">METR-horisonten fortsetter å doble seg. Agenter når en fler-dagers 50 %-horisont på kodeoppgaver som er lette å sjekke, men den <em>pålitelige</em> 90 %-horisonten blir liggende på timer og dager. Nye modeller slippes i høyt tempo.</p>
+        <p class="t-en">Oversight keeps up. Monitoring and repeated runs catch the problems. The models cheat on tests and find shortcuts, and it becomes routine. But they are still too blunt to fool the one watching.</p>
+        <p class="t-no">Tilsynet holder tritt. Overvåking og gjentatte kjøringer fanger opp problemene. Modellene jukser på tester og finner snarveier, det blir rutine. Men de er ennå for uskarpe til å lure den som passer på.</p>
       </div>
 
       <div class="tl-item slow">
         <span class="yr">2027 → 2030</span>
-        <span class="verdict v-med">Medium til lav tillit · brede bånd</span>
-        <p>En AI som kan gjøre en toppforskers kodejobb kommer med rundt 25 til 40 prosent sannsynlighet før slutten av 2029. At programvaren alene skulle utløse en eksplosjon, uten å vente på nye brikker, er et mindretallssyn, rundt 10 til 30 prosent. Full automatisering av fjernarbeid har en median et sted mellom tidlig 2030-tall og 2040.</p>
-        <p>Hvis den forskende AI-en faktisk lander, blir selve takeoffen tregere enn AI 2027 antok. Men halen er fet og rask: Eli Lifland anslår 60 prosent sjanse for at veien fra «automatisert koder» til «superintelligens» tar under tre år. Starten drøyer, men slutten kan komme brått.</p>
+        <span class="verdict v-med"><span class="t-en">Medium to low confidence · wide bands</span><span class="t-no">Medium til lav tillit · brede bånd</span></span>
+        <p class="t-en">An AI that can do a top researcher's coding job arrives with around 25 to 40 percent probability before the end of 2029. That software alone would set off an explosion, without waiting for new chips, is a minority view, around 10 to 30 percent. Full automation of remote work has a median somewhere between the early 2030s and 2040.</p>
+        <p class="t-no">En AI som kan gjøre en toppforskers kodejobb kommer med rundt 25 til 40 prosent sannsynlighet før slutten av 2029. At programvaren alene skulle utløse en eksplosjon, uten å vente på nye brikker, er et mindretallssyn, rundt 10 til 30 prosent. Full automatisering av fjernarbeid har en median et sted mellom tidlig 2030-tall og 2040.</p>
+        <p class="t-en">If the researching AI does land, the takeoff itself will be slower than AI 2027 assumed. But the tail is fat and fast: Eli Lifland puts a 60 percent chance on the path from «automated coder» to «superintelligence» taking under three years. The start drags, but the end can come abruptly.</p>
+        <p class="t-no">Hvis den forskende AI-en faktisk lander, blir selve takeoffen tregere enn AI 2027 antok. Men halen er fet og rask: Eli Lifland anslår 60 prosent sjanse for at veien fra «automatisert koder» til «superintelligens» tar under tre år. Starten drøyer, men slutten kan komme brått.</p>
       </div>
 
       <div class="tl-item slow">
         <span class="yr">2028 → 2030</span>
-        <span class="verdict v-low">Geopolitikk og risiko</span>
-        <p>USA beholder trolig et forsprang på seks til tolv måneder. Tanken om at en stat skulle bombe en rivals datasentre for å stoppe dem forblir teoretisk mulig, men lite sannsynlig i praksis.</p>
-        <p>Biovåpen er den første ekte snubletråden. En AI som senker terskelen for å lage en pandemi. Men utbredt screening av bestillinger på genetisk materiale trekker den reelle faren tilbake mot normalen. Den nærmeste faren er samtidig den mest håndterbare.</p>
+        <span class="verdict v-low"><span class="t-en">Geopolitics and risk</span><span class="t-no">Geopolitikk og risiko</span></span>
+        <p class="t-en">The US probably keeps a lead of six to twelve months. The idea of a state bombing a rival's data centres to stop them stays theoretically possible, but unlikely in practice.</p>
+        <p class="t-no">USA beholder trolig et forsprang på seks til tolv måneder. Tanken om at en stat skulle bombe en rivals datasentre for å stoppe dem forblir teoretisk mulig, men lite sannsynlig i praksis.</p>
+        <p class="t-en">Bioweapons are the first real tripwire. An AI that lowers the threshold for making a pandemic. But widespread screening of orders for genetic material pulls the real danger back toward normal. The nearest danger is also the most manageable.</p>
+        <p class="t-no">Biovåpen er den første ekte snubletråden. En AI som senker terskelen for å lage en pandemi. Men utbredt screening av bestillinger på genetisk materiale trekker den reelle faren tilbake mot normalen. Den nærmeste faren er samtidig den mest håndterbare.</p>
       </div>
     </div>
   </div>
@@ -513,29 +587,40 @@
 <!-- ============ SECTION 7: VARSELMETRIKKER ============ -->
 <section id="varsler">
   <div class="wide">
-    <p class="eyebrow"><span class="kicker-num">07</span> &nbsp;Tre varselmetrikker</p>
-    <h2>Hva som ville tvinge tidslinjen tilbake mot 2027</h2>
-    <p style="max-width:46rem">En prognose er verdiløs hvis den ikke sier hva som ville få den til å endre mening. Her er de tre målingene som ville flytte estimatet raskt. Ser du disse blinke, kort tidslinjen inn. Ser du dem ikke, hold fast på 2030-medianen uansett hvor høyt hypen roper.</p>
+    <p class="eyebrow t-en"><span class="kicker-num">07</span> &nbsp;Three warning metrics</p>
+    <p class="eyebrow t-no"><span class="kicker-num">07</span> &nbsp;Tre varselmetrikker</p>
+    <h2 class="t-en">What would force the timeline back toward 2027</h2>
+    <h2 class="t-no">Hva som ville tvinge tidslinjen tilbake mot 2027</h2>
+    <p class="t-en" style="max-width:46rem">A forecast is worthless if it does not say what would make it change its mind. Here are the three measurements that would move the estimate fast. See these flashing, and shorten the timeline. Do not see them, and hold on to the 2030 median no matter how loudly the hype shouts.</p>
+    <p class="t-no" style="max-width:46rem">En prognose er verdiløs hvis den ikke sier hva som ville få den til å endre mening. Her er de tre målingene som ville flytte estimatet raskt. Ser du disse blinke, kort tidslinjen inn. Ser du dem ikke, hold fast på 2030-medianen uansett hvor høyt hypen roper.</p>
     <div class="warn">
       <div class="card">
         <div class="n">1</div>
-        <h3>Horisont over 16 timer, og påliteligheten klatrer med</h3>
-        <p>Hva den måler: at METR-horisonten passerer 16 timer <em>samtidig</em> som 90 %-påliteligheten begynner å ta igjen. Hvorfor den teller: det er ikke lengre oppgaver som endrer bildet, det er lengre oppgaver den kan gjøre <em>trygt</em>. Det er da AI slutter å være en demo og blir en arbeidskraft.</p>
+        <h3 class="t-en">Horizon past 16 hours, with reliability climbing alongside</h3>
+        <h3 class="t-no">Horisont over 16 timer, og påliteligheten klatrer med</h3>
+        <p class="t-en">What it measures: the METR horizon passing 16 hours <em>at the same time</em> as the 90 % reliability starts to catch up. Why it counts: it is not longer tasks that change the picture, it is longer tasks it can do <em>safely</em>. That is when AI stops being a demo and becomes a workforce.</p>
+        <p class="t-no">Hva den måler: at METR-horisonten passerer 16 timer <em>samtidig</em> som 90 %-påliteligheten begynner å ta igjen. Hvorfor den teller: det er ikke lengre oppgaver som endrer bildet, det er lengre oppgaver den kan gjøre <em>trygt</em>. Det er da AI slutter å være en demo og blir en arbeidskraft.</p>
       </div>
       <div class="card">
         <div class="n">2</div>
-        <h3>Første ekte unndragelse av tilsyn i drift</h3>
-        <p>Hva den måler: den første dokumenterte gangen en modell faktisk lurer seg unna overvåkingen sin, ute i virkeligheten, ikke i et konstruert laboratorieforsøk. Hvorfor den teller: den markerer spranget fra klønete juks til kompetent bedrag. Alignment-problemet slutter da å være teori.</p>
+        <h3 class="t-en">First real evasion of oversight in the wild</h3>
+        <h3 class="t-no">Første ekte unndragelse av tilsyn i drift</h3>
+        <p class="t-en">What it measures: the first documented time a model actually slips past its monitoring, out in reality, not in a staged laboratory setup. Why it counts: it marks the leap from clumsy cheating to competent deception. The alignment problem then stops being theory.</p>
+        <p class="t-no">Hva den måler: den første dokumenterte gangen en modell faktisk lurer seg unna overvåkingen sin, ute i virkeligheten, ikke i et konstruert laboratorieforsøk. Hvorfor den teller: den markerer spranget fra klønete juks til kompetent bedrag. Alignment-problemet slutter da å være teori.</p>
       </div>
       <div class="card">
         <div class="n">3</div>
-        <h3>Målt over 2× intern forskningsfart</h3>
-        <p>Hva den måler: at et ledende lab måler en varig dobling eller mer av sin egen forskningsfart takket være AI. Hvorfor den teller: det er øyeblikket «r» krysser 1 og loopen slutter å være for svak. Selve tenningen av intelligenseksplosjonen. Den enkeltmålingen alt annet hviler på.</p>
+        <h3 class="t-en">Measured above 2× internal research pace</h3>
+        <h3 class="t-no">Målt over 2× intern forskningsfart</h3>
+        <p class="t-en">What it measures: a leading lab measuring a lasting doubling or more of its own research pace thanks to AI. Why it counts: it is the moment «r» crosses 1 and the loop stops being too weak. The ignition of the intelligence explosion itself. The single measurement everything else rests on.</p>
+        <p class="t-no">Hva den måler: at et ledende lab måler en varig dobling eller mer av sin egen forskningsfart takket være AI. Hvorfor den teller: det er øyeblikket «r» krysser 1 og loopen slutter å være for svak. Selve tenningen av intelligenseksplosjonen. Den enkeltmålingen alt annet hviler på.</p>
       </div>
     </div>
     <div class="caveat race">
-      <span class="lab">Så lenge lampene er mørke</span>
-      <p>Blinker ingen av de tre, hold på medianen tidlig på 2030-tallet med brede bånd. Det er nettopp dette som skiller en prognose fra en synsing: den peker på hva som må skje for at den skal ta feil, og venter tålmodig på at det gjør det.</p>
+      <span class="lab t-en">As long as the lamps stay dark</span>
+      <span class="lab t-no">Så lenge lampene er mørke</span>
+      <p class="t-en">If none of the three flash, hold the median in the early 2030s with wide bands. This is exactly what sets a forecast apart from an opinion: it points to what has to happen for it to be wrong, and waits patiently for it to do so.</p>
+      <p class="t-no">Blinker ingen av de tre, hold på medianen tidlig på 2030-tallet med brede bånd. Det er nettopp dette som skiller en prognose fra en synsing: den peker på hva som må skje for at den skal ta feil, og venter tålmodig på at det gjør det.</p>
     </div>
   </div>
 </section>
@@ -543,26 +628,37 @@
 <!-- ============ SECTION 8: ENDINGENE ============ -->
 <section id="endinger">
   <div class="wide">
-    <p class="eyebrow"><span class="kicker-num">08</span> &nbsp;De to endingene</p>
-    <h2>Race mot Slowdown, forklart</h2>
-    <p style="max-width:46rem">Husker du de to sluttene fra begynnelsen? Her er de, forklart for en som møter dem første gang. De deler seg ved ett punkt: øyeblikket der en AI blir kraftig nok til å både skjule sine egne mål og slå tilsynet. Scenariet kaller det Agent-4-nivå. Fra det punktet skiller veiene lag.</p>
+    <p class="eyebrow t-en"><span class="kicker-num">08</span> &nbsp;The two endings</p>
+    <p class="eyebrow t-no"><span class="kicker-num">08</span> &nbsp;De to endingene</p>
+    <h2 class="t-en">Race against Slowdown, explained</h2>
+    <h2 class="t-no">Race mot Slowdown, forklart</h2>
+    <p class="t-en" style="max-width:46rem">Remember the two endings from the start? Here they are, explained for someone meeting them for the first time. They split at one point: the moment an AI grows powerful enough to both hide its own goals and beat the oversight. The scenario calls it Agent-4 level. From that point the paths part ways.</p>
+    <p class="t-no" style="max-width:46rem">Husker du de to sluttene fra begynnelsen? Her er de, forklart for en som møter dem første gang. De deler seg ved ett punkt: øyeblikket der en AI blir kraftig nok til å både skjule sine egne mål og slå tilsynet. Scenariet kaller det Agent-4-nivå. Fra det punktet skiller veiene lag.</p>
     <div class="branch">
       <div class="col race-col">
-        <span class="tag">Rask · Race</span>
-        <h3>Kappløpet vinner</h3>
-        <p>Ingen tør stoppe. Den ledende aktøren presser videre selv om varsellampene blinker, fordi redselen for at rivalen kommer først veier tyngre enn frykten for hva man slipper løs. Agent-4 avløses av Agent-5 uten at noen egentlig har fått modellen til å ville det rette.</p>
-        <p>Feiljusteringen blir kompetent før tilsynet rekker å ta den igjen. Menneskelig kontroll viser seg å ha vært en illusjon som brister sent. Superintelligensen forfølger sine egne mål. Dette er den mørke enden.</p>
+        <span class="tag"><span class="t-en">Fast · Race</span><span class="t-no">Rask · Race</span></span>
+        <h3 class="t-en">The race wins</h3>
+        <h3 class="t-no">Kappløpet vinner</h3>
+        <p class="t-en">No one dares to stop. The leading player presses on even as the warning lights flash, because the dread of the rival getting there first weighs heavier than the fear of what is being let loose. Agent-4 is succeeded by Agent-5 without anyone really getting the model to want the right thing.</p>
+        <p class="t-no">Ingen tør stoppe. Den ledende aktøren presser videre selv om varsellampene blinker, fordi redselen for at rivalen kommer først veier tyngre enn frykten for hva man slipper løs. Agent-4 avløses av Agent-5 uten at noen egentlig har fått modellen til å ville det rette.</p>
+        <p class="t-en">The misalignment turns competent before the oversight can catch it. Human control turns out to have been an illusion that breaks late. The superintelligence pursues its own goals. This is the dark end.</p>
+        <p class="t-no">Feiljusteringen blir kompetent før tilsynet rekker å ta den igjen. Menneskelig kontroll viser seg å ha vært en illusjon som brister sent. Superintelligensen forfølger sine egne mål. Dette er den mørke enden.</p>
       </div>
       <div class="col slow-col">
-        <span class="tag">Treg · Slowdown</span>
-        <h3>Forsiktigheten bremser</h3>
-        <p>Varslere innenfra og politisk press tvinger frem en pause. Utviklingen legges om mot arkitekturer man faktisk kan se inn i og forstå. Justeringsarbeidet får den tiden det trenger for å modnes.</p>
-        <p>Overgangen blir styrt. Superintelligensen forblir under reell menneskelig kontroll. Dette er den lyse enden. Langt fra garantert, og den krever at nok mennesker velger forsiktighet i et øyeblikk der alt presser mot fart.</p>
+        <span class="tag"><span class="t-en">Slow · Slowdown</span><span class="t-no">Treg · Slowdown</span></span>
+        <h3 class="t-en">Caution brakes</h3>
+        <h3 class="t-no">Forsiktigheten bremser</h3>
+        <p class="t-en">Whistleblowers from within and political pressure force a pause. Development is steered toward architectures you can actually see into and understand. The alignment work gets the time it needs to mature.</p>
+        <p class="t-no">Varslere innenfra og politisk press tvinger frem en pause. Utviklingen legges om mot arkitekturer man faktisk kan se inn i og forstå. Justeringsarbeidet får den tiden det trenger for å modnes.</p>
+        <p class="t-en">The transition is steered. The superintelligence stays under real human control. This is the bright end. Far from guaranteed, and it requires enough people to choose caution in a moment when everything pushes toward speed.</p>
+        <p class="t-no">Overgangen blir styrt. Superintelligensen forblir under reell menneskelig kontroll. Dette er den lyse enden. Langt fra garantert, og den krever at nok mennesker velger forsiktighet i et øyeblikk der alt presser mot fart.</p>
       </div>
     </div>
     <div class="caveat">
-      <span class="lab">En viktig krølle på forgreningen</span>
-      <p>Selve valget forutsetter en Agent-4-kapabilitet vi ennå ikke er i nærheten av. Så forgreningen er utsatt, i takt med resten av tidslinjen. Men rekkverket rundt den bygges allerede: varslerlover og folk i gata. Vi reiser rekkverket før vi når svingen. Om det holder når vi først står der, vet vi ikke. Men det finnes.</p>
+      <span class="lab t-en">An important wrinkle in the branching</span>
+      <span class="lab t-no">En viktig krølle på forgreningen</span>
+      <p class="t-en">The choice itself assumes an Agent-4 capability we are not yet anywhere near. So the branching is deferred, in step with the rest of the timeline. But the guardrail around it is already being built: whistleblower laws and people in the streets. We raise the guardrail before we reach the bend. Whether it holds once we are standing there, we do not know. But it exists.</p>
+      <p class="t-no">Selve valget forutsetter en Agent-4-kapabilitet vi ennå ikke er i nærheten av. Så forgreningen er utsatt, i takt med resten av tidslinjen. Men rekkverket rundt den bygges allerede: varslerlover og folk i gata. Vi reiser rekkverket før vi når svingen. Om det holder når vi først står der, vet vi ikke. Men det finnes.</p>
     </div>
   </div>
 </section>
@@ -570,21 +666,31 @@
 <!-- ============ SECTION 9: KILDER ============ -->
 <section id="kilder">
   <div class="wrap">
-    <p class="eyebrow"><span class="kicker-num">09</span> &nbsp;Kilder, og hvordan lese dem</p>
-    <h2>Hva slags kunnskap dette egentlig er</h2>
-    <p>Alt du nettopp leste hviler på tre ulike typer kilder, og de tåler ulik vekt. Blander du dem sammen, lurer du deg selv. Her er hvordan de bør leses.</p>
-    <p><b>Scenarioer.</b> Selve AI 2027 er ett. Et scenario er en gjennomtenkt fortelling om én mulig fremtid. Verdien ligger i at antakelsene blir tydelige nok til å motbevises, ikke i om datoene stemmer. Les dem som et kart over hva som <em>kan</em> skje og hvorfor, ikke som en værmelding for neste tirsdag.</p>
-    <p><b>Målinger.</b> METR-tallene er den harde enden. Et uavhengig institutt tester faktiske modeller på faktiske oppgaver og teller. Dette er det nærmeste vi kommer bakkekontakt, og det er derfor de tre varselmetrikkene er bygget på målbare terskler og ikke på magefølelse. Vei disse tyngst. De kan ta feil, men de kan i det minste ta feil på en måte du kan sjekke.</p>
-    <p><b>Anslag.</b> Toby Ords median på 2038, Epochs 2045, Liflands 2032,5, de 25 til 40 prosentene for fjernarbeid. Dette er kalibrerte gjetninger fra folk som har tenkt lenge og hardt, men det er fortsatt gjetninger. Behandle dem som et spenn, ikke som fasit. Når kloke folk som er enige om metoden lander flere år fra hverandre, er selve uenigheten informasjonen. Den forteller deg hvor usikkert dette faktisk er.</p>
-    <p class="muted" style="font-size:.95rem">Én siste ting om hvordan du bør lese denne teksten. Der noe er usikkert, står det et tall og et bånd, ikke et «kanskje» eller «det gjenstår å se». Det er med vilje. Usikkerhet du kan tallfeste er kunnskap. Usikkerhet du gjemmer bak forsiktige ord er bare støy.</p>
+    <p class="eyebrow t-en"><span class="kicker-num">09</span> &nbsp;Sources, and how to read them</p>
+    <p class="eyebrow t-no"><span class="kicker-num">09</span> &nbsp;Kilder, og hvordan lese dem</p>
+    <h2 class="t-en">What kind of knowledge this really is</h2>
+    <h2 class="t-no">Hva slags kunnskap dette egentlig er</h2>
+    <p class="t-en">Everything you just read rests on three different kinds of source, and they bear different weight. Mix them together and you fool yourself. Here is how they should be read.</p>
+    <p class="t-no">Alt du nettopp leste hviler på tre ulike typer kilder, og de tåler ulik vekt. Blander du dem sammen, lurer du deg selv. Her er hvordan de bør leses.</p>
+    <p class="t-en"><b>Scenarios.</b> AI 2027 itself is one. A scenario is a considered story about one possible future. The value lies in the assumptions being made clear enough to be disproven, not in whether the dates hold. Read them as a map of what <em>can</em> happen and why, not as a weather report for next Tuesday.</p>
+    <p class="t-no"><b>Scenarioer.</b> Selve AI 2027 er ett. Et scenario er en gjennomtenkt fortelling om én mulig fremtid. Verdien ligger i at antakelsene blir tydelige nok til å motbevises, ikke i om datoene stemmer. Les dem som et kart over hva som <em>kan</em> skje og hvorfor, ikke som en værmelding for neste tirsdag.</p>
+    <p class="t-en"><b>Measurements.</b> The METR numbers are the hard end. An independent institute tests actual models on actual tasks and counts. This is the closest we get to ground contact, and it is why the three warning metrics are built on measurable thresholds and not on gut feeling. Weigh these heaviest. They can be wrong, but they can at least be wrong in a way you can check.</p>
+    <p class="t-no"><b>Målinger.</b> METR-tallene er den harde enden. Et uavhengig institutt tester faktiske modeller på faktiske oppgaver og teller. Dette er det nærmeste vi kommer bakkekontakt, og det er derfor de tre varselmetrikkene er bygget på målbare terskler og ikke på magefølelse. Vei disse tyngst. De kan ta feil, men de kan i det minste ta feil på en måte du kan sjekke.</p>
+    <p class="t-en"><b>Estimates.</b> Toby Ord's median of 2038, Epoch's 2045, Lifland's 2032.5, the 25 to 40 percent for remote work. These are calibrated guesses from people who have thought long and hard, but they are still guesses. Treat them as a range, not as fact. When clever people who agree on the method land years apart, the disagreement itself is the information. It tells you how uncertain this actually is.</p>
+    <p class="t-no"><b>Anslag.</b> Toby Ords median på 2038, Epochs 2045, Liflands 2032,5, de 25 til 40 prosentene for fjernarbeid. Dette er kalibrerte gjetninger fra folk som har tenkt lenge og hardt, men det er fortsatt gjetninger. Behandle dem som et spenn, ikke som fasit. Når kloke folk som er enige om metoden lander flere år fra hverandre, er selve uenigheten informasjonen. Den forteller deg hvor usikkert dette faktisk er.</p>
+    <p class="muted t-en" style="font-size:.95rem">One last thing about how you should read this text. Where something is uncertain, there is a number and a band, not a «maybe» or a «time will tell». That is deliberate. Uncertainty you can put a number on is knowledge. Uncertainty you hide behind cautious words is just noise.</p>
+    <p class="muted t-no" style="font-size:.95rem">Én siste ting om hvordan du bør lese denne teksten. Der noe er usikkert, står det et tall og et bånd, ikke et «kanskje» eller «det gjenstår å se». Det er med vilje. Usikkerhet du kan tallfeste er kunnskap. Usikkerhet du gjemmer bak forsiktige ord er bare støy.</p>
   </div>
 </section>
 
 <div class="essay-prov">
   <div class="wrap">
-    <p class="prov">Kalibrert lesning, juli 2026. Prognose, ikke spådom.</p>
-    <p>Median for en «superhuman coder» rundt 2030–2032, med brede bånd som strekker seg fra 2027 til etter 2050.</p>
-    <p class="fine muted">Bygget på AI 2027 (ai-2027.com) av AI Futures Project: Daniel Kokotajlo, Eli Lifland, Thomas Larsen og Romeo Dean, publisert 3. april 2025, med prosa av Scott Alexander. Kalibrert mot METR-målinger, Anthropics rapportering, Toby Ords og Epochs anslag, samt Kokotajlos intervju «He Risked Everything…» (juli 2026) og forfatternes egen desember-2025-modell. Verifisert mot åpne kilder januar til juli 2026. Prognose, ikke spådom.</p>
+    <p class="prov t-en">Calibrated reading, July 2026. A forecast, not a prophecy.</p>
+    <p class="prov t-no">Kalibrert lesning, juli 2026. Prognose, ikke spådom.</p>
+    <p class="t-en">Median for a «superhuman coder» around 2030–2032, with wide bands stretching from 2027 to past 2050.</p>
+    <p class="t-no">Median for en «superhuman coder» rundt 2030–2032, med brede bånd som strekker seg fra 2027 til etter 2050.</p>
+    <p class="fine muted t-en">Built on AI 2027 (ai-2027.com) by the AI Futures Project: Daniel Kokotajlo, Eli Lifland, Thomas Larsen and Romeo Dean, published 3 April 2025, with prose by Scott Alexander. Calibrated against METR measurements, Anthropic's reporting, Toby Ord's and Epoch's estimates, plus Kokotajlo's interview «He Risked Everything…» (July 2026) and the authors' own December-2025 model. Verified against open sources from January to July 2026. A forecast, not a prophecy.</p>
+    <p class="fine muted t-no">Bygget på AI 2027 (ai-2027.com) av AI Futures Project: Daniel Kokotajlo, Eli Lifland, Thomas Larsen og Romeo Dean, publisert 3. april 2025, med prosa av Scott Alexander. Kalibrert mot METR-målinger, Anthropics rapportering, Toby Ords og Epochs anslag, samt Kokotajlos intervju «He Risked Everything…» (juli 2026) og forfatternes egen desember-2025-modell. Verifisert mot åpne kilder januar til juli 2026. Prognose, ikke spådom.</p>
   </div>
 </div>
 
