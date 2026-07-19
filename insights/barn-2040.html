@@ -249,6 +249,10 @@
     a{text-decoration:none;}
     .branch{grid-template-columns:1fr 1fr;}
   }
+
+  /* --- de-collision with site styles.css (essay reuses generic class names) --- */
+  .hero{background:transparent !important;min-height:0 !important;display:block !important;text-align:left !important;overflow:visible !important;align-items:stretch !important;justify-content:flex-start !important;}
+  .hero::before{content:none !important;background:none !important;}
 </style>
 </head>
 <body>
