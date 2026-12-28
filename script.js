@@ -102,7 +102,7 @@
      4. EMAIL SIGNUP FORM — Supabase subscriber insert
      --------------------------------------------------------------- */
   var SUPABASE_URL = 'https://pktmwbuxyzoeodyvxtji.supabase.co';
-  var SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBrdG13YnV4eXpvZW9keXZ4dGppIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzIzMTU1MDUsImV4cCI6MjA4Nzg5MTUwNX0.qSmnanAOiDhRm-cruF1BxgB2jm8aL44XLBI636i3Rvw';
+  var SUPABASE_KEY = 'sb_publishable_ls1gywvgHro2424BKT_LUw_JnlAbjRc';
 
   var form = document.getElementById('signup-form');
   var formError = document.getElementById('form-error');
@@ -143,8 +143,7 @@
       fetch(SUPABASE_URL + '/rest/v1/subscribers', {
         method: 'POST',
         headers: {
-          'apikey': SUPABASE_ANON,
-          'Authorization': 'Bearer ' + SUPABASE_ANON,
+          'apikey': SUPABASE_KEY,
           'Content-Type': 'application/json',
           'Prefer': 'return=minimal'
         },
@@ -246,8 +245,7 @@
     fetch(SUPABASE_URL + '/rest/v1/page_views', {
       method: 'POST',
       headers: {
-        'apikey': SUPABASE_ANON,
-        'Authorization': 'Bearer ' + SUPABASE_ANON,
+        'apikey': SUPABASE_KEY,
         'Content-Type': 'application/json',
         'Prefer': 'return=minimal'
       },
